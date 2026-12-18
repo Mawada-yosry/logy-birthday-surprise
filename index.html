@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Logy! 💜</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<div id="sky" aria-hidden="true"></div>
+<canvas aria-hidden="true"></canvas>
+<aside hidden><button id="play" aria-label="Pause music">Ⅱ</button><span id="song"></span><button id="next" aria-label="Next track">▷▷</button><button id="mute" aria-label="Mute music">♫</button></aside>
+<main>
+<section>
+<svg class="crown" viewBox="0 0 100 65" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 47 7 16 Q38 54 50 6 Q62 54 93 16 L82 47 Q50 40 18 47ZM19 54Q50 47 81 54 M50 26l-5 7 5 6 5-6Z"/><circle cx="50" cy="5" r="3"/><circle cx="6" cy="14" r="3"/><circle cx="94" cy="14" r="3"/></svg>
+<small>Today is all about you.</small>
+<h1>Happy Birthday,<em>Logy!</em></h1>
+<p>A little surprise made just for you.</p>
+<button class="cta" onclick="start()">Open Your Surprise <span>✧</span></button>
+</section>
+<section hidden>
+<h2>Every moment with you is a memory worth keeping.</h2>
+<div class="row"><button onclick="slide(-1)" aria-label="Previous">‹</button><button id="card" aria-label="Expand memory"></button><button onclick="slide(1)" aria-label="Next">›</button></div>
+<p id="count"></p>
+<button class="cta" onclick="go(2)">Read your letter →</button>
+</section>
+<section hidden><h2>A Letter for My Favorite Person</h2>
+<button id="mail" aria-label="Open letter"><i></i><b>L</b></button>
+<article hidden></article>
+<button class="cta" hidden onclick="go(3)">Time for a wish →</button></section>
+<section hidden><h2>Close your eyes and make a wish, Logy.</h2>
+<div class="cake"><div id="candles"></div><em>Logy</em></div>
+<button class="cta" id="wish">Make a Wish</button>
+<div hidden id="blessing"><p>May all your wishes come true. You deserve the whole world.</p><button class="cta" onclick="go(4)">One last surprise →</button></div></section>
+<section hidden><div id="secret"><small>For Logain</small><button id="gift" aria-label="Open gift"><i></i></button><p>Tap to unwrap</p></div>
+<div hidden id="finale"><h2>Happy Birthday, <em>Logy!</em></h2><p>The world is a little more beautiful with you in it.</p><p>I love you endlessly. 💜</p><button class="cta" onclick="location.reload()">Replay Surprise</button></div></section>
+</main>
+<footer hidden><button id="back" aria-label="Back">‹</button><span id="steps"></span><button id="heart" aria-label="A secret message">♥</button></footer>
+<output hidden></output>
+<dialog><button onclick="this.parentNode.close()" aria-label="Close">×</button><div></div></dialog>
+<script src="assets/letter.js"></script><script src="assets/photos.js"></script><script src="assets/music.js"></script><script src="app.js"></script></body></html>

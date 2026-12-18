@@ -65,7 +65,7 @@ function reveal(button,fn){
 mail.onclick=()=>reveal(mail,()=>{$('article').hidden=sections[2].lastElementChild.hidden=false})
 candles.innerHTML='<i></i>'.repeat(5)
 wish.onclick=()=>{candles.className='out';wish.hidden=true;blessing.hidden=false;change(2);celebrate(true,true)}
-gift.onclick=()=>reveal(gift,()=>{secret.hidden=true;finale.hidden=false;change(2);celebrate(true,true)})
+gift.onclick=()=>reveal(gift,()=>{secret.hidden=true;finale.hidden=false;showDance();celebrate(true,true)})
 function celebrate(hearts,fire=false){
  const canvas=$('canvas'),c=canvas.getContext('2d'),w=canvas.width=innerWidth,h=canvas.height=innerHeight
  const colors=['#e5e7eb','#c084fc','#9251ff','#fceaff']

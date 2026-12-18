@@ -1,6 +1,6 @@
 // Audio and credits are stored in assets/music/.
 const tracks = [
-  ['Happy Birthday to You', 'english.mp3'],
+  ['Happy Birthday to You', 'english.mp3?v=vocals'],
   ['كل سنة', 'kol-sana.mp3']
 
 ]

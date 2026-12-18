@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Happy Birthday, Logy! 💜</title>
 <link rel="stylesheet" href="style.css">
-<body>
+<link rel="stylesheet" href="finale.css"><body>
 <div id="sky" aria-hidden="true"></div>
 <canvas aria-hidden="true"></canvas>
 <aside hidden><button id="play" aria-label="Pause music">Ⅱ</button><span id="song"></span><button id="next" aria-label="Next track">▷▷</button><button id="mute" aria-label="Mute music">♫</button></aside>
@@ -29,9 +29,9 @@
 <button class="cta" id="wish">Make a Wish</button>
 <div hidden id="blessing"><p>May all your wishes come true. You deserve the whole world.</p><button class="cta" onclick="go(4)">One last surprise →</button></div></section>
 <section hidden><div id="secret"><small>For Logain</small><button id="gift" aria-label="Open gift"><i></i></button><p>Tap to unwrap</p></div>
-<div hidden id="finale"><h2>Happy Birthday, <em>Logy!</em></h2><p>The world is a little more beautiful with you in it.</p><p>I love you endlessly. 💜</p><button class="cta" onclick="location.reload()">Replay Surprise</button></div></section>
+<div hidden id="finale"><h2>Happy Birthday, <em>Logy!</em></h2><div id="dais"><canvas id="teddy" role="img" aria-label="Dancing teddy bear with a purple bow"></canvas></div><div id="karaoke"><strong></strong><span></span></div><p>The world is a little more beautiful with you in it.</p><p>I love you endlessly. 💜</p><button class="cta" onclick="location.reload()">Replay Surprise</button></div></section>
 </main>
 <footer hidden><button id="back" aria-label="Back">‹</button><span id="steps"></span><button id="heart" aria-label="A secret message">♥</button></footer>
 <output hidden></output>
 <dialog><button onclick="this.parentNode.close()" aria-label="Close">×</button><div></div></dialog>
-<script src="assets/letter.js"></script><script src="assets/photos.js"></script><script src="assets/music.js?v=kol-sana-2"></script><script src="app.js"></script></body></html>
+<script src="assets/letter.js"></script><script src="assets/photos.js"></script><script src="assets/music.js?v=bear"></script><script src="app.js?v=bear"></script><script defer src="finale.js"></script></body></html>

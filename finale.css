@@ -1,0 +1,15 @@
+#finale{animation:rise .8s both}
+#finale h2{font-size:clamp(30px,5svh,52px);margin:0}
+#finale h2 em{display:inline;font-size:1.46em}
+#finale p{font-size:clamp(17px,2.5svh,24px);margin:8px auto}
+#finale .cta{margin-top:10px}
+#dais{position:relative;margin:auto;width:min(83vw,42svh,425px);aspect-ratio:10/9;background:radial-gradient(ellipse,#924cff55,transparent 68%)}
+#dais:before{content:"";position:absolute;inset:87% 14% 1%;border-radius:50%;background:radial-gradient(ellipse,#12052699,#bb76ff66 53%,transparent 70%);box-shadow:0 6px 17px #bf73ff38}
+#teddy,.bearFrames{position:relative;display:block;inset:auto;width:100%;height:auto;z-index:1}
+#dais i{position:absolute;bottom:0;color:#da9cff;font:22px Arial;animation:drift 4s infinite ease-out;opacity:0;text-shadow:0 0 10px #a64cff}
+@keyframes drift{15%,75%{opacity:1}100%{transform:translate(10px,-28svh) rotate(25deg);opacity:0}}
+#karaoke{min-height:70px;display:grid;align-content:center;text-align:center}
+#karaoke strong{font:600 clamp(21px,3.2svh,32px)/1.4 Royal;color:#e8c3ff;text-shadow:0 0 9px #b13aff,0 0 21px #963bfd}
+#karaoke span{font:18px/1.5 Royal;color:#c5acd8;min-height:27px}
+#karaoke[lang=ar]>*{font-family:Taj,Arial}
+@media(max-width:420px){#karaoke strong{font-size:21px}#karaoke span{font-size:16px}#finale h2{font-size:28px}}
